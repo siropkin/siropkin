@@ -16,6 +16,7 @@ Frontend engineer by day, AI experimenter on nights and weekends. I build tools 
 
 ### Projects
 
+- 🤫 **[secret encounters](https://srdkn.com/secret-encounters/)** — a year of r/Affairs in numbers: 125,668 anonymous posts distilled into a vintage interactive infographic — who looks for whom, and why
 - 🛠️ **[side project census](https://srdkn.com/side-project-census/)** — year-to-date census of r/SideProject: 90,758 side projects classified and counted
 - 📡 **[offer radar](https://srdkn.com/offer-radar/)** — every recruiter pitch I've received, logged & answered
 - 🌉 **[chrome-bridge](https://github.com/siropkin/chrome-bridge)** — Let any AI agent drive your real logged-in Chrome — open tabs, sessions, SSO — via one CLI and one extension, zero dependencies
