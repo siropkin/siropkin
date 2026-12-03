@@ -1,10 +1,10 @@
 # Hi, I'm Ivan 👋
 
-I'm a frontend engineer in the Bay Area. By day I lead the frontend of [Verkada](https://www.verkada.com) Sound Systems; on nights and weekends I build small tools and data pieces — browser extensions, IDE plugins, CLIs for AI agents — whatever scratches the itch.
+I'm a frontend engineer in the Bay Area. At work I lead the frontend of [Verkada](https://www.verkada.com) Sound Systems. After work I build small things: browser extensions, IDE plugins, CLIs for AI agents, data projects. Sometimes I [write about them](https://srdkn.com/#writing).
 
 ### Projects
 
-- 🌉 **[chrome-bridge](https://github.com/siropkin/chrome-bridge)** — let any AI agent drive your real logged-in Chrome — tabs, sessions, SSO — via one CLI and one extension, zero dependencies · 41 users in the Chrome Web Store
+- 🔌 **[chrome-bridge](https://github.com/siropkin/chrome-bridge)** — let any AI agent drive your real logged-in Chrome — tabs, sessions, SSO — via one CLI and one extension, zero dependencies · 41 users in the Chrome Web Store
 - ⌨️ **[kursor](https://github.com/siropkin/kursor)** — keyboard language indicator on your cursor, for [IntelliJ](https://github.com/siropkin/kursor) and [VS Code](https://github.com/siropkin/kursor-vscode) · 16,795 downloads on JetBrains Marketplace
 - 📡 **[offer radar](https://srdkn.com/offer-radar/)** — every recruiter pitch I've received, logged & answered · 190 so far
 - 🤖 **[robinhood-ai-trading-bot](https://github.com/siropkin/robinhood-ai-trading-bot)** — simple AI-powered trading bot for Robinhood · ★ 135
